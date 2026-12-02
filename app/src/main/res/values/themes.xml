@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Lessons" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#12142B</item>
+        <item name="android:colorAccent">#8B9DFF</item>
+    </style>
+    <style name="Theme.Lessons.Dialog" parent="android:Theme.Material.Dialog">
+        <item name="android:colorAccent">#8B9DFF</item>
+        <item name="android:windowBackground">@drawable/dialog_bg</item>
+    </style>
+</resources>
